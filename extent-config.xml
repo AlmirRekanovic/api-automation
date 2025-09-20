@@ -1,0 +1,9 @@
+<extentreports>
+  <configuration>
+    <reportName>API Automation Report</reportName>
+    <documentTitle>Extent Report</documentTitle>
+    <encoding>UTF-8</encoding>
+    <protocol>HTTPS</protocol>
+    <theme>STANDARD</theme>
+  </configuration>
+</extentreports>
