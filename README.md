@@ -2,7 +2,7 @@
 
 Automated API tests for the **Bookstore API** (`/api/v1/Books` and `/api/v1/Authors`), built with:
 
-- Java 17
+- Java 25
 - RestAssured
 - TestNG
 - Lombok
